@@ -1,2 +1,0 @@
-import{j as e,i as t}from"./main-EI7r9XHV.js";import{a0 as o}from"./App-Dpeh8V_D.js";import{C as a}from"./CheckboxFieldFF-NB45eEKE.js";import"./checkbox-field-ChO66ptS.js";import"./createToggleChangeHandler-DXbZSfNQ.js";function s(){return e.jsx(o,{name:"repeatable",type:"checkbox",component:a,label:t.t("Allow multiple events in this stage"),dataTest:"formfields-repeatable"})}export{s as RepeatableField};
-//# sourceMappingURL=RepeatableField-DjWAOsxo.js.map
