@@ -1,0 +1,2 @@
+import{j as o,i as t}from"./main-BZKyOqgc.js";import{a0 as e}from"./App-BEJ317NL.js";import{C as i}from"./CheckboxFieldFF-DxKf-qoa.js";import"./checkbox-field-CDVCWLjJ.js";import"./createToggleChangeHandler-DXbZSfNQ.js";function m(){return o.jsx(e,{component:i,type:"checkbox",name:"allowAuditLog",dataTest:"formfields-allowAuditLog",label:t.t("Record access to tracked entities"),validateFields:[]})}export{m as AllowAuditLogField};
+//# sourceMappingURL=AllowAuditLogField-B4Pys-Zs.js.map
