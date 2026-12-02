@@ -1,0 +1,2 @@
+import{j as i,i as t}from"./main-BGBoWiVA.js";import{a0 as a}from"./App-kba609Ye.js";import{u as o}from"./useCheckMaxLengthFromSchema-OaV4bdaz.js";import{I as r}from"./InputFieldFF-CFN234vB.js";function d(){const e=o("dataElement","url");return i.jsx(a,{component:r,dataTest:"formfields-url",inputWidth:"400px",name:"url",label:t.t("URL"),helpText:t.t("Shown with description when collecting data."),validateFields:[],validate:e})}export{d as UrlField};
+//# sourceMappingURL=UrlField-C496uGoZ.js.map

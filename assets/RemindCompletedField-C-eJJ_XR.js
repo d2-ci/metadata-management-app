@@ -1,0 +1,2 @@
+import{j as e,i as t}from"./main-BGBoWiVA.js";import{a0 as o}from"./App-kba609Ye.js";import{C as m}from"./CheckboxFieldFF-CM4X-kNb.js";import"./checkbox-field-CfbwjyKP.js";import"./createToggleChangeHandler-DXbZSfNQ.js";function d(){return e.jsx(o,{name:"remindCompleted",type:"checkbox",component:m,label:t.t("Ask user to complete enrollment after completion"),dataTest:"formfields-remindCompleted",validateFields:[]})}export{d as RemindCompletedField};
+//# sourceMappingURL=RemindCompletedField-C-eJJ_XR.js.map
