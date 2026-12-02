@@ -1,2 +1,0 @@
-import{j as i,B as e}from"./main-Db0vsr2L.js";import{a0 as p}from"./App-DLZgpBZ6.js";import{I as s}from"./InputFieldFF-LxYJ561W.js";function j({name:t,label:r,required:o}){return i.jsx(p,{name:t,children:({input:n,meta:x})=>i.jsx(e,{width:"400px",minWidth:"100px",children:i.jsx(s,{input:n,meta:x,label:r,required:o})})})}export{j as ActionTextInputField};
-//# sourceMappingURL=ActionTextInputField-aX3kPsbo.js.map
