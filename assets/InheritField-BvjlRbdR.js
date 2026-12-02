@@ -1,0 +1,2 @@
+import{j as e,i}from"./main-C7dPAjBi.js";import{a0 as t}from"./App-C5bbz0lQ.js";import{C as r}from"./CheckboxFieldFF-ZAho0NPU.js";import"./checkbox-field-CNYlG9Ib.js";import"./createToggleChangeHandler-DXbZSfNQ.js";function l(){return e.jsx(t,{component:r,dataTest:"formfields-inherit",name:"inherit",label:i.t("Inherit values from tracked entities linked by a relationship"),type:"checkbox",validateFields:[]})}export{l as InheritField};
+//# sourceMappingURL=InheritField-BvjlRbdR.js.map
