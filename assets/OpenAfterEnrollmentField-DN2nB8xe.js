@@ -1,0 +1,2 @@
+import{j as e,i as t}from"./main-DTJq0ohM.js";import{a0 as o}from"./App-2Rujz3W9.js";import{C as r}from"./CheckboxFieldFF-CooIj9Uu.js";import"./checkbox-field-Di5DDdio.js";import"./createToggleChangeHandler-DXbZSfNQ.js";function p(){return e.jsx(o,{name:"openAfterEnrollment",type:"checkbox",component:r,label:t.t("Open data entry form after enrollment"),dataTest:"formfields-openAfterEnrollment",validateFields:[]})}export{p as OpenAfterEnrollmentField};
+//# sourceMappingURL=OpenAfterEnrollmentField-DN2nB8xe.js.map
