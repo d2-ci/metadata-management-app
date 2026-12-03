@@ -1,0 +1,2 @@
+import{j as r}from"./main-C7dPAjBi.js";import"./App-C5bbz0lQ.js";import{S as e}from"./StandardFormField-8Tvj6Km3.js";import"./LocationField-D-JxTYJi.js";import{NotificationTemplateField as o}from"./NotificationTemplateField-CvsQ3qtk.js";import"./ModelSingleSelectField-Du3rWJE5.js";function f(i,t){return r.jsx(e,{children:r.jsx(o,{programId:i,required:!0,disabled:t})})}export{f as sendMessage};
+//# sourceMappingURL=sendMessage-BGZp0RTV.js.map
