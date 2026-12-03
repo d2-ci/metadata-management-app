@@ -1,0 +1,2 @@
+import{i as t}from"./main-DGwphR-h.js";import{optionGroupFields as p}from"./optionGroup-C7YLaw9P.js";import"./App-YsCj7eWj.js";import"./StandardFormField-Bjo8ukTM.js";import"./LocationField-Cywj_Uvt.js";import"./DataElementWithOptionSetField-DRm3YBjs.js";import"./useClearFormFields-BQYQ4bOW.js";import"./TrackedEntityAttributeWithOptionSetField-BZYpm8cZ.js";import"./OptionGroupField-CcTRfs2-.js";import"./ModelSingleSelectField--hYo-XEG.js";const x=o=>p(o,t.t("Option group to show"));export{x as showOptionGroup};
+//# sourceMappingURL=showOptionGroup-XBW38Gf8.js.map
