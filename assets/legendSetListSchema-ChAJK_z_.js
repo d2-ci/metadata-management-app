@@ -1,2 +1,0 @@
-import{z as t,K as i,A as s,B as e,ao as a}from"./App-BrRcxXBG.js";import"./main-CHsJgFyV.js";import{g as m}from"./getDefaults-CN7qwr7W.js";const{identifiable:r,withDefaultListColumns:l,withAttributeValues:n}=i,o=t({name:e().trim(),code:e().trim().optional(),symbolizer:e().optional(),legends:s(t({id:e(),name:e(),startValue:a(),endValue:a(),color:e()})).optional()}),g=r.merge(o).merge(n).merge(l),u=m(o);export{u as initialValues,o as legendSetBaseSchema,g as legendSetListSchema};
-//# sourceMappingURL=legendSetListSchema-ChAJK_z_.js.map
