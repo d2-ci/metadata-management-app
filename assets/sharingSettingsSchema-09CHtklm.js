@@ -1,2 +1,0 @@
-import{z as a,aP as e,B as o,J as p}from"./App-BlMg8Jpw.js";import"./main-Vq7n5el0.js";const t=a({owner:o().optional(),external:p().optional(),public:o().optional(),userGroups:e(a({id:o(),access:o(),displayName:o().optional()})).optional(),users:e(a({id:o(),access:o(),displayName:o().optional()})).optional()});export{t as sharingSettingsSchema};
-//# sourceMappingURL=sharingSettingsSchema-09CHtklm.js.map
