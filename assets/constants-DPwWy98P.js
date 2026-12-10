@@ -1,2 +1,0 @@
-import{i as a}from"./main-B7TTg5mq.js";import{f as l}from"./App-tzL0hDl1.js";const o=[{value:"",label:a.t("<No value>")},{value:"NONE",label:a.t("None")},{value:"POINT",label:a.t("Point")},{value:"POLYGON",label:a.t("Polygon")}],N=[{value:"ON_COMPLETE",label:l("ON_COMPLETE")},{value:"ON_UPDATE_AND_INSERT",label:l("ON_UPDATE_AND_INSERT")}];export{o as featureTypeOptions,N as validationStrategyOptions};
-//# sourceMappingURL=constants-DPwWy98P.js.map

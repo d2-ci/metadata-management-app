@@ -1,2 +1,0 @@
-import{i}from"./main-B7TTg5mq.js";import{optionGroupFields as t}from"./optionGroup-CFFxLA0K.js";import"./App-tzL0hDl1.js";import"./StandardFormField-BjJu8BBp.js";import"./LocationField-DoF7Hrci.js";import"./DataElementWithOptionSetField-8oX5d4oX.js";import"./useClearFormFields-DLIrdegQ.js";import"./TrackedEntityAttributeWithOptionSetField-CBye20H2.js";import"./OptionGroupField-BYRTkdj_.js";import"./ModelSingleSelectField-BGYvar-a.js";const x=o=>t(o,i.t("Option group to hide"));export{x as hideOptionGroup};
-//# sourceMappingURL=hideOptionGroup-6TbWtoZB.js.map
