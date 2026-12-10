@@ -1,0 +1,2 @@
+import{i as o}from"./main-C0WHdK52.js";import{z as m,A as s,B as r}from"./App-DwqdhrGu.js";import{c as i}from"./validate-DLoFuq0h.js";import{m as c}from"./mergeSchemaBase-DgZG7znu.js";const t=m({id:r(),displayName:r(),name:r()}),n=c.extend({sources:s(t).min(1,o.t("At least one source is required")).default([]),target:t}).transform(e=>({...e,sources:e.sources.map(a=>a.id),target:e.target.id})),u=i(n);export{n as mergeFormSchema,u as validate};
+//# sourceMappingURL=IndicatorMergeSchema-CM1dTXc4.js.map
