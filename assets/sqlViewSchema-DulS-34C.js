@@ -1,0 +1,2 @@
+import{z as r,K as m,B as e,am as t,aK as a,aL as s}from"./App-C12gkE8w.js";import"./main-_AQqbq3n.js";import{c}from"./validate-Dk46ysCr.js";import{a as l}from"./getDefaults-BA0A8c6s.js";const{identifiable:n,withAttributeValues:p,withDefaultListColumns:S}=m,i=r({type:t(s),cacheStrategy:t(a),sqlQuery:e(),description:e().trim().optional()}).merge(n),T=i.merge(S),o=i.merge(p),V=l(o,{type:s.VIEW,cacheStrategy:a.RESPECT_SYSTEM_SETTING}),f=c(o);export{V as initialValues,o as sqlViewFormSchema,T as sqlViewListSchema,f as validate};
+//# sourceMappingURL=sqlViewSchema-DulS-34C.js.map

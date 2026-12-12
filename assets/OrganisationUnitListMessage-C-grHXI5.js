@@ -1,0 +1,2 @@
+import{j as r,x as e,i as a}from"./main-_AQqbq3n.js";import{S as c,a as x,b as f,c as m}from"./SectionListMessages-Bq67jO5p.js";import"./App-C12gkE8w.js";const g=({orgUnitCount:i,isFiltering:n,queries:t})=>{const o=t.find(s=>s.error);return o?(console.error(o.error),r.jsx(c,{})):t.some(s=>s.isFetching)?r.jsx(x,{}):n&&i<1?r.jsx(f,{}):i<1?r.jsx(m,{children:r.jsx(e,{children:a.t("No organisation units available")})}):null};export{g as OrganisationUnitListMessage};
+//# sourceMappingURL=OrganisationUnitListMessage-C-grHXI5.js.map
