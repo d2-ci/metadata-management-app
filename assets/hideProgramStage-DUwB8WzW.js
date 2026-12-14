@@ -1,0 +1,2 @@
+import{j as r,i as e}from"./main-BWOKI8xO.js";import"./App-CT3jacSG.js";import{S as o}from"./StandardFormField-CJ1WPnCr.js";import{ProgramStageSelectField as i}from"./ProgramStageSelectField-DdYgB6gx.js";import"./LocationField-P2-4XB1n.js";import"./ModelSingleSelectField-D3iGlYtG.js";function g(t){return r.jsx(o,{children:r.jsx(i,{programId:t,label:e.t("Program stage"),required:!0})})}export{g as hideProgramStage};
+//# sourceMappingURL=hideProgramStage-DUwB8WzW.js.map
