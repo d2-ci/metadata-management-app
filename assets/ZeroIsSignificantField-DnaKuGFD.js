@@ -1,0 +1,2 @@
+import{j as i,i as e}from"./main-S9uTCnmD.js";import{a0 as t}from"./App-VZOyKQmG.js";import{C as o}from"./CheckboxFieldFF-B1PB4cTL.js";import"./checkbox-field-Dk-Hfqyw.js";import"./createToggleChangeHandler-DXbZSfNQ.js";function f(){return i.jsx(t,{component:o,dataTest:"formfields-zeroIsSignificant",name:"zeroIsSignificant",label:e.t("Store zero data values"),type:"checkbox",validateFields:[]})}export{f as ZeroIsSignificantField};
+//# sourceMappingURL=ZeroIsSignificantField-DnaKuGFD.js.map
