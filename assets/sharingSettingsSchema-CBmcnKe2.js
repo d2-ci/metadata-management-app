@@ -1,0 +1,2 @@
+import{z as a,aP as e,B as o,J as p}from"./App-CMaSwoan.js";import"./main-Bsrz34-M.js";const t=a({owner:o().optional(),external:p().optional(),public:o().optional(),userGroups:e(a({id:o(),access:o(),displayName:o().optional()})).optional(),users:e(a({id:o(),access:o(),displayName:o().optional()})).optional()});export{t as sharingSettingsSchema};
+//# sourceMappingURL=sharingSettingsSchema-CBmcnKe2.js.map
