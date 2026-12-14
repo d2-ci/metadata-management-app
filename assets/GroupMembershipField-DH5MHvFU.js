@@ -1,0 +1,2 @@
+import{j as t,i as e}from"./main-DK8micuw.js";import"./App-DXdsj2cX.js";import{M as a}from"./ModelTransferField-ROm_bR7N.js";function o({resource:r}){return t.jsx(a,{dataTest:`formfields-${r}`,name:r,query:{resource:r,params:{fields:["id","displayName"]}},leftHeader:e.t("Available groups"),rightHeader:e.t("Selected groups"),filterPlaceholder:e.t("Filter available groups"),filterPlaceholderPicked:e.t("Filter selected groups"),leftFooter:t.jsx(t.Fragment,{})})}export{o as G};
+//# sourceMappingURL=GroupMembershipField-DH5MHvFU.js.map
