@@ -1,0 +1,2 @@
+import{j as e,i as o}from"./main-Cd46Qdvn.js";import{a0 as t}from"./App-IywOJ2iG.js";import{C as a}from"./CheckboxFieldFF-8grwYWYV.js";import"./checkbox-field-CYul5u4T.js";import"./createToggleChangeHandler-DXbZSfNQ.js";function s(){return e.jsx(t,{component:a,type:"checkbox",name:"enableChangeLog",dataTest:"formfields-enableChangeLog",label:o.t("Record change history for attribute values"),validateFields:[]})}export{s as EnableChangeLogField};
+//# sourceMappingURL=EnableChangeLogField-DHdkwuG0.js.map
