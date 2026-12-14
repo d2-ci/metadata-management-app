@@ -1,0 +1,2 @@
+import{j as o,i as t}from"./main-BbivSR3n.js";import{a0 as r}from"./App-xI0w23Wi.js";import{C as e}from"./CheckboxFieldFF-D9nWNmyv.js";import"./checkbox-field-CXDxIxel.js";import"./createToggleChangeHandler-DXbZSfNQ.js";function c(){return o.jsx(r,{name:"blockEntryForm",type:"checkbox",component:e,label:t.t("Block data entry after completion"),dataTest:"formfields-blockEntryForm",validateFields:[]})}export{c as BlockEntryFormField};
+//# sourceMappingURL=BlockEntryFormField-1S-3DuX7.js.map
