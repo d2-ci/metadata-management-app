@@ -1,0 +1,2 @@
+import{K as i,z as e,ao as a,B as t}from"./App-CNLwd55F.js";import"./main-DTyGuFAE.js";import{c as m}from"./validate-CZcOoQKY.js";import{g as l}from"./getDefaults-Bwonnbcu.js";const{identifiable:s,withDefaultListColumns:n}=i,o=e({name:t().trim(),orgUnitLevel:a().optional(),categoryOptionGroupSet:e({id:t()}).optional()}),r=s.merge(o).extend({orgUnitLevel:a()}),g=o.merge(n),L=l(r),f=m(r);export{r as dataApprovalLevelFormSchema,g as dataApprovalLevelListSchema,L as initialValues,f as validate};
+//# sourceMappingURL=dataApprovalLevelsSchema-BOhgaJf8.js.map
