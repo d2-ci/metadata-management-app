@@ -1,0 +1,2 @@
+import{j as a,i as e}from"./main-BudYzBzV.js";import{bg as m,a0 as r}from"./App-DaKy4Uv1.js";import{u as o}from"./useCheckMaxLengthFromSchema-DiBApmbK.js";import{I as i}from"./InputFieldFF-6mMTzzJc.js";function l(){const t=o(m.trackedEntityAttribute,"formName");return a.jsx(r,{component:i,dataTest:"formfields-formName",inputWidth:"400px",name:"formName",label:e.t("Form name"),helpText:e.t("An alternative name used in data entry forms."),validateFields:[],validate:t})}export{l as FormNameField};
+//# sourceMappingURL=FormNameField-QAcLt4Q8.js.map
