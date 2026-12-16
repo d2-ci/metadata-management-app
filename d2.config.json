@@ -207,7 +207,7 @@
       "url": "#/resources"
     }
   ],
-  "version": "0.185.7",
+  "version": "0.185.8",
   "description": "",
   "entryPoints": {
     "app": "index.html"

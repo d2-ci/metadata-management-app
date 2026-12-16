@@ -1,0 +1,2 @@
+import{N as a,ar as o,z as e,B as r,ay as n}from"./App-DyHal8wh.js";import"./main-CeOMTktY.js";import{g as s}from"./getDefaults-B2l9SO-g.js";const{identifiable:i}=a,t=n(["LISTING","SEQUENTIAL","MATRIX"]),c=i.extend({description:r().optional(),renderType:e({MOBILE:e({type:t.default("LISTING")}),DESKTOP:e({type:t.default("LISTING")})}),sortOrder:o.number().int().default(0)}),S=s(c);export{S as initialStageSectionValues,c as stageSectionFormSchema};
+//# sourceMappingURL=stageSectionFormSchema-CTAsTWY3.js.map
