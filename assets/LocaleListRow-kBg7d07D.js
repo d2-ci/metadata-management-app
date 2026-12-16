@@ -1,2 +1,0 @@
-import{R as w,j as s,v as R}from"./main-DK8micuw.js";import{D as j,bv as r,bw as o}from"./App-DXdsj2cX.js";const n=w.memo(function({active:i,selectedColumns:c,modelData:a,onClick:t,renderActions:x,renderColumnValue:p}){return s.jsxs(j,{className:R(o.listRow,{[o.active]:i}),dataTest:"section-list-row",children:[s.jsx(r,{width:"48px"}),c.map(e=>s.jsx(r,{onClick:()=>t==null?void 0:t(a),children:p(e,a)},e.path)),s.jsx(r,{children:x(a)})]})});export{n as LocaleListRow};
-//# sourceMappingURL=LocaleListRow-kBg7d07D.js.map
