@@ -1,0 +1,2 @@
+import{a as c}from"./App-DaKy4Uv1.js";import{c as l}from"./main-BudYzBzV.js";const p=({categoryComboId:e,selectedCategories:t,...o})=>{const s=c(),i=`id:ne:${e}`,n=t.map(u=>`categories.id:eq:${u.id}`),r=[`categories:eq:${t.length}`,...n];e&&r.push(i);const a={resource:"categoryCombos",params:{fields:["id","displayName"],filter:r}};return l({staleTime:60*1e3,...o,queryKey:[a],queryFn:s})};export{p as useIdenticalCategoryCombosQuery};
+//# sourceMappingURL=useIdenticalCategoryCombosQuery-CO1fFh8w.js.map
