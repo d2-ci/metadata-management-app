@@ -1,2 +1,0 @@
-import{K as o,z as e,B as i,ax as n}from"./App-DaKy4Uv1.js";import"./main-BudYzBzV.js";import{g as r}from"./getDefaults-TEhLROs5.js";const{identifiable:a,referenceCollection:s}=o,t=n(["LISTING","SEQUENTIAL","MATRIX"]),c=a.extend({description:i().optional(),renderType:e({MOBILE:e({type:t.default("LISTING")}),DESKTOP:e({type:t.default("LISTING")})}),trackedEntityAttributes:s}),T=r(c);export{T as initialSectionValues,c as sectionFormSchema};
-//# sourceMappingURL=sectionFormSchema-Dh_5Dp2b.js.map

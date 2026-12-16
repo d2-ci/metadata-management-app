@@ -1,2 +1,0 @@
-import{K as a,aq as o,z as e,B as r,ax as n}from"./App-DaKy4Uv1.js";import"./main-BudYzBzV.js";import{g as s}from"./getDefaults-TEhLROs5.js";const{identifiable:i}=a,t=n(["LISTING","SEQUENTIAL","MATRIX"]),c=i.extend({description:r().optional(),renderType:e({MOBILE:e({type:t.default("LISTING")}),DESKTOP:e({type:t.default("LISTING")})}),sortOrder:o.number().int().default(0)}),S=s(c);export{S as initialStageSectionValues,c as stageSectionFormSchema};
-//# sourceMappingURL=stageSectionFormSchema-BPnG9E_C.js.map
