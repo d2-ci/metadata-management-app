@@ -1,2 +1,0 @@
-import{j as e,i as s}from"./main-BdlkSfrf.js";import{a0 as a}from"./App-aqkWLuib.js";import{F as l}from"./field-group--8Qck2i0.js";import{R as t}from"./RadioFieldFF-Dk85Ixd-.js";const u=({label:r,helpText:o,moveToTargetLabel:i})=>e.jsxs(l,{label:r,helpText:o,children:[e.jsx(a,{name:"dataMergeStrategy",component:t,label:i,value:"LAST_UPDATED",type:"radio"}),e.jsx(a,{name:"dataMergeStrategy",component:t,label:s.t("Delete the source data values"),value:"DISCARD",type:"radio"})]});export{u as D};
-//# sourceMappingURL=DataValueMergeStrategyField-BUMOVJ95.js.map
