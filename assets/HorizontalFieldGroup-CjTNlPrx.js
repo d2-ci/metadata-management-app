@@ -1,2 +1,0 @@
-import{j as t,h as l}from"./main-BT7sQal4.js";import{F as s}from"./field-set-05O0isub.js";const r="_horizontalField_z0bbk_1",d={horizontalField:r},c=({className:a,children:i,...e})=>{var o;return t.jsx(s,{className:a,dataTest:(o=s.defaultProps)==null?void 0:o.dataTest,children:t.jsx(l,{...e,className:d.horizontalField,children:i})})};export{c as H};
-//# sourceMappingURL=HorizontalFieldGroup-CjTNlPrx.js.map
