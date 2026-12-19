@@ -1,0 +1,2 @@
+import{N as r,z as i,B as e}from"./App-Dy0zzNUW.js";import"./main-BV-lFJfG.js";import{c as a}from"./validate-B-_JtcEB.js";import{g as c}from"./getDefaults-CBmAHwQX.js";const{identifiable:s,referenceCollection:m,withDefaultListColumns:p}=r,t=i({code:e().trim().optional(),description:e().trim().optional()}),o=s.merge(t).extend({predictors:m.default([])}),u=t.merge(p),g=c(o),h=a(o);export{g as initialValues,o as predictorGroupFormSchema,u as predictorGroupListSchema,h as validate};
+//# sourceMappingURL=predictorGroupSchema-Do-1cWIW.js.map

@@ -1,0 +1,2 @@
+import{z as a,aQ as e,B as o,K as p}from"./App-Dy0zzNUW.js";import"./main-BV-lFJfG.js";const t=a({owner:o().optional(),external:p().optional(),public:o().optional(),userGroups:e(a({id:o(),access:o(),displayName:o().optional()})).optional(),users:e(a({id:o(),access:o(),displayName:o().optional()})).optional()});export{t as sharingSettingsSchema};
+//# sourceMappingURL=sharingSettingsSchema-h64IwDKo.js.map

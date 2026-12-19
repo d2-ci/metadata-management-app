@@ -1,0 +1,2 @@
+import{z as o,N as t,K as a,B as e}from"./App-Dy0zzNUW.js";import"./main-BV-lFJfG.js";const{withDefaultListColumns:s,withAttributeValues:m}=t,r=o({fromToName:e(),toFromName:e().optional(),displayFromToName:e(),displayToFromName:e(),bidirectional:a().default(!1),referral:a().default(!1)}),p=r.merge(s).merge(m);export{p as relationshipTypeListSchema};
+//# sourceMappingURL=RelationshipTypeFormSchema-DMH_3sCN.js.map
