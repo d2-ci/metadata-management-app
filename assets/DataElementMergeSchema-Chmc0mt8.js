@@ -1,0 +1,2 @@
+import{i as m}from"./main-DgcnrOUo.js";import{ay as s,z as o,A as i,B as a}from"./App-C4z6KGvA.js";import{c}from"./validate-BhKsEM4E.js";import{m as n}from"./mergeSchemaBase-CL0pDIFi.js";const r=o({id:a(),displayName:a(),name:a()}),p=n.extend({sources:i(r).min(1,m.t("At least one source is required")).default([]),target:r,dataMergeStrategy:s(["LAST_UPDATED","DISCARD"]).default("LAST_UPDATED")}).transform(e=>({...e,sources:e.sources.map(t=>t.id),target:e.target.id})),T=c(p);export{p as mergeFormSchema,T as validate};
+//# sourceMappingURL=DataElementMergeSchema-Chmc0mt8.js.map

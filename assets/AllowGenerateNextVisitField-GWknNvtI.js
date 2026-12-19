@@ -1,0 +1,2 @@
+import{j as e,i as t}from"./main-DgcnrOUo.js";import{a1 as o}from"./App-C4z6KGvA.js";import{C as i}from"./CheckboxFieldFF-D7IjOExh.js";import"./checkbox-field-Dv9NiKhe.js";import"./createToggleChangeHandler-DXbZSfNQ.js";function m(){return e.jsx(o,{name:"allowGenerateNextVisit",type:"checkbox",component:i,label:t.t("Ask user to create a new event after completion"),dataTest:"formfields-allowGenerateNextVisit"})}export{m as AllowGenerateNextVisitField};
+//# sourceMappingURL=AllowGenerateNextVisitField-GWknNvtI.js.map

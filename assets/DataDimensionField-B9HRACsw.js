@@ -1,0 +1,2 @@
+import{j as i,i as a}from"./main-DgcnrOUo.js";import{a1 as t}from"./App-C4z6KGvA.js";import{C as e}from"./CheckboxFieldFF-D7IjOExh.js";import"./checkbox-field-Dv9NiKhe.js";import"./createToggleChangeHandler-DXbZSfNQ.js";function d(){return i.jsx(t,{component:e,dataTest:"formfields-dataDimension",name:"dataDimension",label:a.t("Show as data dimension in analytics apps"),type:"checkbox",validateFields:[]})}export{d as DataDimensionField};
+//# sourceMappingURL=DataDimensionField-B9HRACsw.js.map
