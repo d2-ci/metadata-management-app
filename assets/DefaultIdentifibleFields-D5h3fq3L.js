@@ -1,0 +1,2 @@
+import{j as e}from"./main-fffXpWw6.js";import{b4 as i}from"./App-4BDGpo5j.js";import{S as o}from"./StandardFormField-BaHAX3qK.js";import{C as m}from"./CodeField-B0BUgr7k.js";import{N as t}from"./NameField-GDo1t55S.js";import{S as a}from"./ShortNameField-Cu7W00dn.js";const j=({section:s})=>{const r=i({section:s});return e.jsxs(e.Fragment,{children:[e.jsx(o,{children:e.jsx(t,{schemaSection:r})}),e.jsx(o,{children:e.jsx(a,{schemaSection:r})}),e.jsx(o,{children:e.jsx(m,{schemaSection:r})})]})};export{j as D};
+//# sourceMappingURL=DefaultIdentifibleFields-D5h3fq3L.js.map

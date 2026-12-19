@@ -1,0 +1,2 @@
+import{j as a,i as e}from"./main-fffXpWw6.js";import{a1 as i}from"./App-4BDGpo5j.js";import{u as o}from"./useCheckMaxLengthFromSchema-bryNx5oj.js";import{I as n}from"./InputFieldFF-CctX78g_.js";function r(){const t=o("dataElement","fieldMask");return a.jsx(i,{component:n,inputWidth:"400px",dataTest:"formfields-fieldMask",name:"fieldMask",label:e.t("Field mask"),helpText:e.t("Use a pattern to limit what information can be entered. See documentation for details."),validateFields:[],validate:t})}export{r as FieldMaskField};
+//# sourceMappingURL=FieldMaskField-DWqmQNf6.js.map
