@@ -1,0 +1,2 @@
+import{N as a,z as i,K as m,B as o}from"./App-D_70TuoS.js";import"./main-DqWDbvSo.js";import{c as r}from"./validate-CRbWOmFL.js";import{g as s}from"./getDefaults-TDXUKJ4N.js";const{withAttributeValues:n,withDefaultListColumns:c}=a,t=i({code:o().trim().optional()}),e=n.merge(t).extend({id:o(),ignoreApproval:m().optional().default(!1)}),f=t.merge(c).extend({name:o()}),u=s(e),b=r(e);export{e as categoryOptionComboFormSchema,f as categoryOptionComboListSchema,u as initialValues,b as validate};
+//# sourceMappingURL=categoryOptionComboSchema-C6WSHeqH.js.map

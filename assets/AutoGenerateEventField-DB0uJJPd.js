@@ -1,0 +1,2 @@
+import{j as e,i as t}from"./main-DqWDbvSo.js";import{a1 as o}from"./App-D_70TuoS.js";import{C as n}from"./CheckboxFieldFF-BVLOpX6v.js";import"./checkbox-field-DOG4N_42.js";import"./createToggleChangeHandler-DXbZSfNQ.js";function p(){return e.jsx(o,{name:"autoGenerateEvent",type:"checkbox",component:n,label:t.t("Create an event in this stage on enrollment"),dataTest:"formfields-autoGenerateEvent"})}export{p as AutoGenerateEventField};
+//# sourceMappingURL=AutoGenerateEventField-DB0uJJPd.js.map
