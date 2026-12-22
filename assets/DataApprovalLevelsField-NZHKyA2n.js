@@ -1,0 +1,2 @@
+import{j as a,i as e}from"./main-C7FMRDp3.js";import"./App-CwHc5smr.js";import{M as l}from"./ModelMultiSelectField-m0iI05-K.js";function o(){return a.jsx(l,{name:"dataApprovalLevels",label:e.t("Data approval levels"),dataTest:"formfields-dataapprovallevels",inputWidth:"400px",query:{resource:"dataApprovalLevels",params:{fields:["id","displayName"],order:["displayName"]}}})}export{o as DataApprovalLevelsField};
+//# sourceMappingURL=DataApprovalLevelsField-NZHKyA2n.js.map
