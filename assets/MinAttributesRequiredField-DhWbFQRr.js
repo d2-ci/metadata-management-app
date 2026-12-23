@@ -1,0 +1,2 @@
+import{j as r,i}from"./main-7Lt2hQzb.js";import{a1 as e}from"./App-DQI9F76n.js";import{I as n}from"./InputFieldFF-CSLI0zUH.js";function u(){return r.jsx(e,{component:n,inputWidth:"200px",name:"minAttributesRequiredToSearch",dataTest:"formfields-minattributesrequiredtosearch",type:"number",min:"1",label:i.t("Minimum number of attributes required to search"),format:t=>t==null?void 0:t.toString(),parse:t=>t===void 0?1:t===""?0:Number.parseInt(t,10)})}export{u as MinAttributesRequiredField};
+//# sourceMappingURL=MinAttributesRequiredField-DhWbFQRr.js.map

@@ -1,0 +1,2 @@
+import{j as e,i as t}from"./main-7Lt2hQzb.js";import{a as r}from"./ModelSingleSelectField-G-0f4aVD.js";import"./App-DQI9F76n.js";function l(){return e.jsx("div",{style:{width:"400px"},children:e.jsx(r,{dataTest:"formfields-trackedEntityType",name:"trackedEntityType",label:t.t("Tracked entity"),query:{resource:"trackedEntityTypes",params:{fields:["id","displayName"],order:"displayName:iasc"}},clearable:!0,clearText:t.t("<No value>")})})}export{l as TrackedEntityTypeField};
+//# sourceMappingURL=TrackedEntityTypeField-BzqPM1xf.js.map
