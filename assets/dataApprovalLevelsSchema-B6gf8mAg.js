@@ -1,0 +1,2 @@
+import{N as i,z as e,ap as a,B as t}from"./App-pgZ9nNc_.js";import"./main-riI6DYEP.js";import{c as m}from"./validate-BlfrhvW7.js";import{g as l}from"./getDefaults-D-5_muEr.js";const{identifiable:s,withDefaultListColumns:p}=i,o=e({name:t().trim(),orgUnitLevel:a().optional(),categoryOptionGroupSet:e({id:t()}).optional()}),r=s.merge(o).extend({orgUnitLevel:a()}),g=o.merge(p),L=l(r),f=m(r);export{r as dataApprovalLevelFormSchema,g as dataApprovalLevelListSchema,L as initialValues,f as validate};
+//# sourceMappingURL=dataApprovalLevelsSchema-B6gf8mAg.js.map

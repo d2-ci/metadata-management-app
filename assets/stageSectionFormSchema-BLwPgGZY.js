@@ -1,0 +1,2 @@
+import{N as a,ar as o,z as e,B as r,ay as n}from"./App-pgZ9nNc_.js";import"./main-riI6DYEP.js";import{g as s}from"./getDefaults-D-5_muEr.js";const{identifiable:i}=a,t=n(["LISTING","SEQUENTIAL","MATRIX"]),c=i.extend({description:r().optional(),renderType:e({MOBILE:e({type:t.default("LISTING")}),DESKTOP:e({type:t.default("LISTING")})}),sortOrder:o.number().int().default(0)}),S=s(c);export{S as initialStageSectionValues,c as stageSectionFormSchema};
+//# sourceMappingURL=stageSectionFormSchema-BLwPgGZY.js.map

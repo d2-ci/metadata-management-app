@@ -1,2 +1,0 @@
-import{j as t,i as e}from"./main-fffXpWw6.js";import"./App-4BDGpo5j.js";import{M as a}from"./ModelTransferField-CjFurGEn.js";function o({resource:r}){return t.jsx(a,{dataTest:`formfields-${r}`,name:r,query:{resource:r,params:{fields:["id","displayName"]}},leftHeader:e.t("Available groups"),rightHeader:e.t("Selected groups"),filterPlaceholder:e.t("Filter available groups"),filterPlaceholderPicked:e.t("Filter selected groups"),leftFooter:t.jsx(t.Fragment,{})})}export{o as G};
-//# sourceMappingURL=GroupMembershipField-COQ442JD.js.map

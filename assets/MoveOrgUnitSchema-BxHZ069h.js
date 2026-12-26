@@ -1,0 +1,2 @@
+import{i as r}from"./main-riI6DYEP.js";import{z as t,A as a,B as e}from"./App-pgZ9nNc_.js";import{c as m}from"./validate-BlfrhvW7.js";import{m as i}from"./mergeSchemaBase-C0wBOHyW.js";const o=t({id:e(),displayName:e(),path:e()}),s=i.extend({sources:a(o).min(1,r.t("At least one org unit is required")),target:o.optional()}),g=m(s);export{s as moveFormSchema,g as moveOrgUnitFormValidate};
+//# sourceMappingURL=MoveOrgUnitSchema-BxHZ069h.js.map

@@ -1,0 +1,2 @@
+import{j as o,i as t}from"./main-riI6DYEP.js";import{a1 as e}from"./App-pgZ9nNc_.js";import{C as r}from"./CheckboxFieldFF-Bvwb5BtA.js";import"./checkbox-field-90rNpYHC.js";import"./createToggleChangeHandler-DXbZSfNQ.js";function p(){return o.jsx(e,{component:r,dataTest:"formfields-compulsory",name:"compulsory",label:t.t("Compulsory: all data elements must belong to at least one group in this group set.",{nsSeparator:"~:~"}),type:"checkbox",validateFields:[]})}export{p as CompulsoryField};
+//# sourceMappingURL=CompulsoryField-BvKCDa8f.js.map
